@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>Amazon Ergo 1.0 ― オープンウェイトと企業向けAIエージェント</title>
+      <description>Amazon Frontier Model Researchが2026年12月1日付で発表した「Amazon Ergo 1.0」について、従来のクラウドAPI利用に加え、利用者自身が重みを取得して運用する選択肢という論点から整理します。総パラメータ1.1兆・有効パラメータ550億のMoE構造や100万トークンのコンテキスト窓、Bedrockでの料金・速度、Hugging Faceでの重み配布サイズと独自ライセンスの注意点を、四国めたんとずんだもんの対話で解説します。あわせて、ソフトウェア開発ベンチマーク（DeepSWE・内部AI SWE評価）の読み方や、企業でエージェントを運用する際のデータ保護・リージョン間推論・安全設計のポイントを確認します。主な出典: Amazon Frontier Model Research「Introducing Amazon Ergo」(2026-12-01) / AWS「Amazon Ergo-1.0 – Amazon Bedrock」 / Amazon-FMR「Ergo model card」(Hugging Face) / AWS「Amazon Ergo product page」。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Fri, 04 Dec 2026 17:55:26 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep013-20261204</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=11VpTK1v3XPov0GQaCDyCr2xGIBJl_oW-" length="3925493" type="audio/mpeg"/>
+      <itunes:duration>8:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>超知能の制限をめぐる二つの提案</title>
       <description>最先端AIや超知能の開発を「止めるか進めるか」ではなく、「どんな条件なら次の段階へ進めるか」という視点から、11月末に出た二つの提言を整理します。Anthropic CEOのDario Amodeiによる立法原則・三種類の時間制限と、OpenAIが提示した能力差の上限・監視可能性の考え方を、四国めたんとずんだもんの対話でわかりやすく比較しました。企業側の自己申告と独立監査の違いや、パープレキシティによる能力測定の限界、政策上の論点まで落ち着いて振り返ります。主な出典: Dario Amodei「We Must Pace the Frontier, Part 2」(November 2026) / Sam Altman, Greg Brockman, and OpenAI「People must remain in control of the future」(2026-11-30) / Jakub Pachocki「Perplexity and Intelligence」(2026-11-22) / OpenAI「Introducing ChatGPT」(2022-11-30) / How People Use ChatGPT, Appendix C: ChatGPT Timeline, p.59 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Thu, 03 Dec 2026 17:42:44 +0900</pubDate>
