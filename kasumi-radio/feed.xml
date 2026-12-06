@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>Gemini 4 LiveとGemini 4 Live Translate</title>
+      <description>Googleが公式ブログの日付2026年12月2日で発表した「Gemini 4 Live」と「Gemini 4 Live Translate」について、応答を待つ時間と会話しながら作業する能力の改善という焦点から整理します。会話・視覚支援向けのLiveと70超の言語を対象とする音声間翻訳向けのTranslateの役割・仕様の違い、応答開始時間（0.39秒）や翻訳開始時間（2秒未満）の指標の意味と注意点を、四国めたんとずんだもんの対話で解説します。あわせて、2000超のプリセット音声やSynthID透かし、各製品への段階的な展開計画、モデルカードに明記された限界と安全性の位置づけを確認します。主な出典: Google公式ブログ, Introducing Gemini 4 Live and Gemini 4 Live Translate (2026-12-02) / Google DeepMind, Gemini 4 Audio (Live, Live Translate) Model Card (2026-12-02) / Google DeepMind, Gemini 4 Live Evaluation Report (December 2026, PDF p.3)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Sun, 06 Dec 2026 17:44:21 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep015-20261206</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1jROU5sd4oaX5lV9kQsz6x-SfAHBULzN4" length="3689101" type="audio/mpeg"/>
+      <itunes:duration>7:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIによる暗号研究の進展と耐量子暗号への移行</title>
       <description>2026年12月2日に米国3機関（ONCD・NSA・CISA）が公表した共同声明とNSAの耐量子暗号（PQC）移行要請について、「暗号が全面的に破られた」わけではない点や、公開された理論研究と詳細非公表の発見を同一視しない重要性を整理します。Anthropicの格子暗号に関する理論研究に対するCIRGおよび英国NCSCの評価、NISTが確定したPQC標準3件（ML-KEM・ML-DSA・SLH-DSA）の基礎を、四国めたんとずんだもんの対話で解説します。さらに、長期秘匿情報や機器の署名基盤を踏まえた早期移行の理由、企業8社の共同声明の位置づけ、VercelのTLS・証明書・OIDC移行計画の具体例まで、仮定の例を交えて振り返ります。主な出典: ONCD/NSA/CISA, Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities (2026-12-02) / NSA, NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (2026-12-02) / NIST, NIST Releases First 3 Finalized Post-Quantum Encryption Standards (2024-08-13) / CIRG, Initial Assessment of Anthropic’s Findings on Lattice Cryptography (2026-11-30) / NCSC, NCSC statement on recent post-quantum cryptography research (2026-12-01) / Vercel / Malte Ubl, Vercel’s response to the NSA guidance on post-quantum cryptography (2026-12-03) / 8社共同声明, Joint statement on transition to post-quantum cryptography (2026-12-02)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Sat, 05 Dec 2026 17:49:27 +0900</pubDate>
