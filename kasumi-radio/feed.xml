@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>Qwen4-35B-A3B：オープンウェイトモデルと公開初日の開発環境連携</title>
+      <description>2026年12月4日にAlibabaのQwenチームが公開した「Qwen4-35B-A3B」と、Hugging Faceとの技術統合による公開初日の開発環境対応について整理します。モデル名「35B-A3B」と実際の保存パラメータ規模（モデルカード57B表示・HFブログ全体約560億）の違い、256個から8個＋共有1個を選ぶMoE構造、40層のGated DeltaNetとQwen Sparse Attentionによる公称1,048,576トークン処理の仕組みを、四国めたんとずんだもんの対話で解説します。あわせて、BF16・FP8・OMLX・GGUF等の配布形式や推論エンジン連携、Apache-2.0表示と学習データ公開の区別、企業利用時の仮定例と性能評価の注意点を確認します。主な出典: Qwen Team, Qwen4 official repository (News / Models) / Hugging Face, Welcome Qwen 4: Cutting-edge intelligence on-device (2026-12-04) / Hugging Face blog source (qwen4.md) / Qwen Team, Qwen4-35B-A3B model card / Qwen Cloud, Changelog, Model releases (December 4, 2026)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Mon, 07 Dec 2026 17:55:24 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep016-20261207</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1nmjo9C_4nMSwDARaFF_KFitX3AhEI8ra" length="7690043" type="audio/mpeg"/>
+      <itunes:duration>16:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Gemini 4 LiveとGemini 4 Live Translate</title>
       <description>Googleが公式ブログの日付2026年12月2日で発表した「Gemini 4 Live」と「Gemini 4 Live Translate」について、応答を待つ時間と会話しながら作業する能力の改善という焦点から整理します。会話・視覚支援向けのLiveと70超の言語を対象とする音声間翻訳向けのTranslateの役割・仕様の違い、応答開始時間（0.39秒）や翻訳開始時間（2秒未満）の指標の意味と注意点を、四国めたんとずんだもんの対話で解説します。あわせて、2000超のプリセット音声やSynthID透かし、各製品への段階的な展開計画、モデルカードに明記された限界と安全性の位置づけを確認します。主な出典: Google公式ブログ, Introducing Gemini 4 Live and Gemini 4 Live Translate (2026-12-02) / Google DeepMind, Gemini 4 Audio (Live, Live Translate) Model Card (2026-12-02) / Google DeepMind, Gemini 4 Live Evaluation Report (December 2026, PDF p.3)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Sun, 06 Dec 2026 17:44:21 +0900</pubDate>
