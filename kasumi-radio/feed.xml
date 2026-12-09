@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>OpenAIとApollo Research：外部安全性評価のアクセス範囲と独立性</title>
+      <description>2026年11月16日にOpenAIとApollo Researchが公表した「内部参加型評価」の試行計画について、公式文書で確認できる制度設計と合意条件を整理します。Apolloが掲げる潜脱（subversion／scheming）に関する四つの問い、理想と試行のギャップ、アクセス制限・書面による拒否理由・機密削除と非編集版の委員会共有、安全性論証（safety case）とA〜Eの提案判定区分を、四国めたんとずんだもんの対話で解説します。さらに、メタ透明性（meta-transparency）の役割や、工場検査・監視カメラなどの仮定の例を通じて、外部評価の独立性と限界を見極める視点を確認します。主な出典: Apollo Research, A Pilot Towards Embedded Evaluations (2026-11-16) / OpenAI, Our first phase of embedded assessments (2026-11-16) / Apollo Research, Principles for Embedded Evaluations (2026-09-30) / OpenAI, Priorities and principles for effective third party assessments (2026-09-22)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Wed, 09 Dec 2026 17:44:13 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep018-20261209</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1bmPHhWuvmSf3zV6ZwR2qm1oWFpJiJNsP" length="6882679" type="audio/mpeg"/>
+      <itunes:duration>14:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Sakana AIのNeurIPS関連研究：CoffeeBenchを中心に、AI経営者の能力と誠実性を考える</title>
       <description>Sakana AIとKPMG AZSAによる共同研究「CoffeeBench」（arXiv初稿2026年6月15日、v2 11月13日、NeurIPS 2026 Evaluations and Datasets Track採択）を中心に、AIエージェントの経営能力と規範遵守の関係を整理します。6社の仮想コーヒー市場での90日間通常評価と、交代条件付き30日間KPI試験（売上2万ドル・純利益8千ドル）で観測された循環取引、相手モデルや期末在庫再評価による違い、監査予告・禁止指示の限界を、四国めたんとずんだもんの対話で解説します。あわせて、実務導入に向けた仮定例と設計の視点、関連する記憶研究2件（CMM・Fast Weights Recurrent Transformer）の概要と注意点を確認します。主な出典: Sugiura et al., CoffeeBench (arXiv abstract) / Sugiura et al., CoffeeBench v2 full text / SakanaAI/CoffeeBench GitHub repository / Sakana AI / KPMG AZSA, CoffeeBench research overview / Regan et al., Continuous Memory Machines (arXiv) / Sakana AI, From Continuous Thought to Continuous Memory / Anokhin et al., Fast Weights Recurrent Transformer (arXiv) / NeurIPS 2026 official conference page。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Tue, 08 Dec 2026 17:44:02 +0900</pubDate>
