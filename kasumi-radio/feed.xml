@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>AIエージェントの相互運用性：持ち運べる文脈と記憶の境界</title>
+      <description>OpenAI、Notion、Microsoft、NVIDIAの4社が協力企業として名を連ねる共同書簡「Interoperable Context」（最終更新2026年12月7日）を中心に、AIエージェントの相互運用性と「持ち運べる文脈・記憶の境界」を整理します。共有対象の例（知識ベース・スキル・指示・文書等）と製品内に留める期待があり得る例外（会話履歴・記憶・個人化情報等）の切り分け、出発点となるMCP・AGENTS.md・Agent Skills・Agent Pluginsの役割を、四国めたんとずんだもんの対話で解説します。さらに、五つの仮定の例を通じて、プライバシー保護とベンダーロックイン緩和のバランス、今後の評価観点を確認します。主な出典: Interoperable Context, Promoting greater choice across the AI ecosystem (2026-12-07) / Model Context Protocol, What is the Model Context Protocol (MCP)? / AGENTS.md official website / Agent Skills Overview。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Thu, 10 Dec 2026 17:44:57 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep019-20261210</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1siT5qZ7Sre_yPgsRdxjHnyprmvCqOLaR" length="6915126" type="audio/mpeg"/>
+      <itunes:duration>14:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>OpenAIとApollo Research：外部安全性評価のアクセス範囲と独立性</title>
       <description>2026年11月16日にOpenAIとApollo Researchが公表した「内部参加型評価」の試行計画について、公式文書で確認できる制度設計と合意条件を整理します。Apolloが掲げる潜脱（subversion／scheming）に関する四つの問い、理想と試行のギャップ、アクセス制限・書面による拒否理由・機密削除と非編集版の委員会共有、安全性論証（safety case）とA〜Eの提案判定区分を、四国めたんとずんだもんの対話で解説します。さらに、メタ透明性（meta-transparency）の役割や、工場検査・監視カメラなどの仮定の例を通じて、外部評価の独立性と限界を見極める視点を確認します。主な出典: Apollo Research, A Pilot Towards Embedded Evaluations (2026-11-16) / OpenAI, Our first phase of embedded assessments (2026-11-16) / Apollo Research, Principles for Embedded Evaluations (2026-09-30) / OpenAI, Priorities and principles for effective third party assessments (2026-09-22)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Wed, 09 Dec 2026 17:44:13 +0900</pubDate>
