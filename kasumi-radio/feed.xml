@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>公開望遠鏡データからの準惑星候補発見とAI</title>
+      <description>Anthropicが12月8日に公開した研究当事者の報告と、MITチームによる原論文をもとに、公開望遠鏡データ（TESSなど）からの太陽系外縁天体「TESS TNO-2」の発見とAIの役割を整理します。「第9惑星」との違いや、複数枚の画像をずらして重ねる「シフト・アンド・スタック」の仕組み、複数時期の観測による裏付けをわかりやすく解説します。さらに、反射率の仮定によって変わる直径推定の幅や、国際天文学連合（IAU）の準惑星の定義、AI支援の成果と限界についても確認します。主な出典: Anthropic, A new dwarf planet, hidden in public data (2026-12-08) / Han et al., Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS (arXiv:2611.18452v1) / TESS at MIT, Seven Years of TESS Precovery Observations of the Dwarf-planet Candidate 2026 ED138 (2026-10-30) / NASA, Hypothetical Planet X / NASA, What is a Planet? / Anthropic, Claude Fable 5.2 and Mythos 5.2 (2026-11-09)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Fri, 11 Dec 2026 17:46:15 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep020-20261211</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=138vxps8yKxNTP0IgBl4a32xjijDHCiI6" length="8407713" type="audio/mpeg"/>
+      <itunes:duration>17:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIエージェントの相互運用性：持ち運べる文脈と記憶の境界</title>
       <description>OpenAI、Notion、Microsoft、NVIDIAの4社が協力企業として名を連ねる共同書簡「Interoperable Context」（最終更新2026年12月7日）を中心に、AIエージェントの相互運用性と「持ち運べる文脈・記憶の境界」を整理します。共有対象の例（知識ベース・スキル・指示・文書等）と製品内に留める期待があり得る例外（会話履歴・記憶・個人化情報等）の切り分け、出発点となるMCP・AGENTS.md・Agent Skills・Agent Pluginsの役割を、四国めたんとずんだもんの対話で解説します。さらに、五つの仮定の例を通じて、プライバシー保護とベンダーロックイン緩和のバランス、今後の評価観点を確認します。主な出典: Interoperable Context, Promoting greater choice across the AI ecosystem (2026-12-07) / Model Context Protocol, What is the Model Context Protocol (MCP)? / AGENTS.md official website / Agent Skills Overview。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Thu, 10 Dec 2026 17:44:57 +0900</pubDate>
