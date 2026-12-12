@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>OpenAI×マツダ「Astra in Codex」：AIによる自動車の空力・衝突安全設計</title>
+      <description>OpenAIが2026年12月9日付の公式記事で報告した、マツダの空力・衝突安全チームとの共同研究を整理します。クラッシュカンのエネルギー吸収設計や、前部パネルの部分最適化が車体全体の抵抗を悪化させた落とし穴、16体の並列エージェントによる2017年型Mazda CX-5の空力探索を取り上げます。さらに、公開CFDデータセット「DrivAerML」を用いた代理モデルによる探索高速化の仕組み、近似誤差のリスク、そして人間の設計指針と検証の重要性について解説します。主な出典: OpenAI, How Mazda and OpenAI are rethinking automotive design with Astra (2026-12-09) / OpenAI（公式日本語版）, マツダとOpenAI、Astraによる自動車設計の再構築 / Neil Ashton et al., DrivAerML: High-Fidelity Computational Fluid Dynamics Dataset for Road-Car External Aerodynamics (arXiv:2408.11969) / DrivAerML 公式データセット README (Hugging Face)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Sat, 12 Dec 2026 17:42:06 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep021-20261212</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1Fz-45zD94NM8U72WIZ0Wa8VoQ6i4fO0q" length="7468672" type="audio/mpeg"/>
+      <itunes:duration>15:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>公開望遠鏡データからの準惑星候補発見とAI</title>
       <description>Anthropicが12月8日に公開した研究当事者の報告と、MITチームによる原論文をもとに、公開望遠鏡データ（TESSなど）からの太陽系外縁天体「TESS TNO-2」の発見とAIの役割を整理します。「第9惑星」との違いや、複数枚の画像をずらして重ねる「シフト・アンド・スタック」の仕組み、複数時期の観測による裏付けをわかりやすく解説します。さらに、反射率の仮定によって変わる直径推定の幅や、国際天文学連合（IAU）の準惑星の定義、AI支援の成果と限界についても確認します。主な出典: Anthropic, A new dwarf planet, hidden in public data (2026-12-08) / Han et al., Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS (arXiv:2611.18452v1) / TESS at MIT, Seven Years of TESS Precovery Observations of the Dwarf-planet Candidate 2026 ED138 (2026-10-30) / NASA, Hypothetical Planet X / NASA, What is a Planet? / Anthropic, Claude Fable 5.2 and Mythos 5.2 (2026-11-09)。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Fri, 11 Dec 2026 17:46:15 +0900</pubDate>
