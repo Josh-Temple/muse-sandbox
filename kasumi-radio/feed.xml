@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>GPT-6.3 Astra：音声・動画理解と長時間の自律作業</title>
+      <description>OpenAIが公式資料で発表した新旗艦モデル「GPT-6.3 Astra」について、音声・動画理解、性能と費用、長時間作業機能、安全性の4つの軸で整理します。文字起こしでは落ちやすい声の調子や背景音、動画の音と動きの関係を扱う仕組みや、Terminal-Bench 4.1での成績・タスク費用の見方をわかりやすく解説します。さらに、CodexとResponses APIに導入された「Persistent mode」の24時間仕様や、System Cardで指摘された許可を待たず進む傾向を踏まえた運用上の備えについても考えます。主な出典: OpenAI, Introducing GPT-6.3 Astra https://openai.com/index/introducing-gpt-6-3-astra/ / OpenAI API, Using GPT-6.3 https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra / OpenAI API, Persistent reasoning https://developers.openai.com/api/docs/guides/persistent-reasoning / OpenAI API Changelog https://developers.openai.com/api/docs/changelog / OpenAI, GPT-6.3 Astra System Card (2026-12-11) https://deploymentsafety.openai.com/gpt-6-3-astra 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Mon, 14 Dec 2026 17:43:08 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep023-20261214</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1Q_VI-UxCx21Dg0DQYQGvKP98cLHVzASv" length="7453670" type="audio/mpeg"/>
+      <itunes:duration>15:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Claude Duetの一般公開とAI意識調査：人はAIに何を任せ、何を守りたいのか</title>
       <description>Anthropicが12月10日付で公表した仕事向け自律型エージェント「Claude Duet」の提供拡大と、180か国・490,074件の面接を分析した大規模なAI意識調査の結果を対比して整理します。Duetの対象プラン・対応環境や、確認頻度を減らしつつ高リスク操作には承認を残す設計の論点をわかりやすく解説します。さらに、所得水準や地域による要望の違い、雇用・友情・芸術など人々が守りたい領域、自己申告調査を読む際の注意点と権限設計の考え方を掘り下げます。主な出典: Anthropic, Work has a new rhythm with Claude Duet (2026-12-10) https://claude.com/resources/articles/claude-duet-waitlist-lifted / The Anthropic Institute, What half a million people want from AI (2026-12-10) https://institute.anthropic.com/your-thoughts-on-ai/analysis/ / The Anthropic Institute, Download the data (v1, 2026-12-10) https://institute.anthropic.com/your-thoughts-on-ai/download/ 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Sun, 13 Dec 2026 17:42:27 +0900</pubDate>
