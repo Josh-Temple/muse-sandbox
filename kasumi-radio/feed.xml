@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>AIが数学の未解決問題に挑む：証明原稿の公開と検証の違い</title>
+      <description>OpenAIが12月12日付の公開リポジトリ更新履歴で発表した、新規数学原稿12本（超越数論関連8本、ディオファントス問題3本、拡張リーマン予想1本）の公開事実と主張の範囲を整理します。「原稿の公開」と「数学的な正しさの確立」の違いを軸に、拡張リーマン予想、abc予想（1+8=9の小さな計算例）、Schanuel予想の3本について、素数・ゼータ関数・超越数と代数的独立の基礎から解説します。さらに、証明支援系Leanでの形式化で確認できる範囲と未検証の範囲、10月7日の撤回記録が示す訂正可能性など、AI時代の数学検証の論点を掘り下げます。主な出典: OpenAI math: history.md (December 12, 2026 / October 7, 2026) https://github.com/openai/math/blob/main/history.md / OpenAI math: README https://github.com/openai/math / The extended Riemann hypothesis for Dedekind zeta functions (main.tex) https://raw.githubusercontent.com/openai/math/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex / The abc conjecture (main.tex) https://raw.githubusercontent.com/openai/math/main/preprints/The-abc-conjecture-December-11-2026/build/main.tex / Schanuel’s conjecture (main.tex) https://raw.githubusercontent.com/openai/math/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex / Lean formalization catalogue (formalization.yaml) https://raw.githubusercontent.com/openai/math/main/lean/formalization.yaml / Schanuel.lean https://raw.githubusercontent.com/openai/math/main/lean/OAI/NumberTheory/Transcendence/Schanuel.lean 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Tue, 15 Dec 2026 17:45:20 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep024-20261215</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1vbwg0Wnihezxwmikte84ZvHUwONpe20X" length="6988662" type="audio/mpeg"/>
+      <itunes:duration>14:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>GPT-6.3 Astra：音声・動画理解と長時間の自律作業</title>
       <description>OpenAIが公式資料で発表した新旗艦モデル「GPT-6.3 Astra」について、音声・動画理解、性能と費用、長時間作業機能、安全性の4つの軸で整理します。文字起こしでは落ちやすい声の調子や背景音、動画の音と動きの関係を扱う仕組みや、Terminal-Bench 4.1での成績・タスク費用の見方をわかりやすく解説します。さらに、CodexとResponses APIに導入された「Persistent mode」の24時間仕様や、System Cardで指摘された許可を待たず進む傾向を踏まえた運用上の備えについても考えます。主な出典: OpenAI, Introducing GPT-6.3 Astra https://openai.com/index/introducing-gpt-6-3-astra/ / OpenAI API, Using GPT-6.3 https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra / OpenAI API, Persistent reasoning https://developers.openai.com/api/docs/guides/persistent-reasoning / OpenAI API Changelog https://developers.openai.com/api/docs/changelog / OpenAI, GPT-6.3 Astra System Card (2026-12-11) https://deploymentsafety.openai.com/gpt-6-3-astra 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Mon, 14 Dec 2026 17:43:08 +0900</pubDate>
