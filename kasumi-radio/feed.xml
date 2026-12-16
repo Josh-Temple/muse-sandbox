@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>Meta FAIRの脳活動基盤モデルと映画知覚の再構成</title>
+      <description>Meta FAIRの研究チームが公開している2つの研究、脳活動の基盤モデル「Universal Brain Model（UBM）」と、映画視聴時のfMRI記録から映像・音・言語の特徴を再構成する「Brain Perception Decoder（BPD）」を整理します。EEG・MEG・iEEG・fMRI・fNIRSという5種類の計測方式をマスク付き自己符号化で学ぶ仕組みや、脳内の映像ファイルを取り出すのではなく推定特徴から新しく生成する点の違いをわかりやすく解説します。さらに、17指標中16指標という評価の正しい読み方や、4名・各約65時間という実験条件の限界、プライバシーと倫理上の論点も確認します。主な出典: Meta, Universal Brain Model (Base) 公式モデルカード https://huggingface.co/facebook/universal-brain-base / Careil et al., Brain Perception Decoder 公式リポジトリ https://github.com/facebookresearch/brain-perception-decoder / Meta, Brain Perception Decoder 公式研究デモ https://aidemos.atmeta.com/brain-perception-decoder / Universal Brain Model 論文ファイル所在 https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Wed, 16 Dec 2026 17:57:00 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep025-20261216</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1ubn3NvpRzP89ji32zfcpuqbN643t0MXX" length="7251877" type="audio/mpeg"/>
+      <itunes:duration>15:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIが数学の未解決問題に挑む：証明原稿の公開と検証の違い</title>
       <description>OpenAIが12月12日付の公開リポジトリ更新履歴で発表した、新規数学原稿12本（超越数論関連8本、ディオファントス問題3本、拡張リーマン予想1本）の公開事実と主張の範囲を整理します。「原稿の公開」と「数学的な正しさの確立」の違いを軸に、拡張リーマン予想、abc予想（1+8=9の小さな計算例）、Schanuel予想の3本について、素数・ゼータ関数・超越数と代数的独立の基礎から解説します。さらに、証明支援系Leanでの形式化で確認できる範囲と未検証の範囲、10月7日の撤回記録が示す訂正可能性など、AI時代の数学検証の論点を掘り下げます。主な出典: OpenAI math: history.md (December 12, 2026 / October 7, 2026) https://github.com/openai/math/blob/main/history.md / OpenAI math: README https://github.com/openai/math / The extended Riemann hypothesis for Dedekind zeta functions (main.tex) https://raw.githubusercontent.com/openai/math/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex / The abc conjecture (main.tex) https://raw.githubusercontent.com/openai/math/main/preprints/The-abc-conjecture-December-11-2026/build/main.tex / Schanuel’s conjecture (main.tex) https://raw.githubusercontent.com/openai/math/main/preprints/Schanuels-conjecture-December-11-2026/build/main.tex / Lean formalization catalogue (formalization.yaml) https://raw.githubusercontent.com/openai/math/main/lean/formalization.yaml / Schanuel.lean https://raw.githubusercontent.com/openai/math/main/lean/OAI/NumberTheory/Transcendence/Schanuel.lean 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Tue, 15 Dec 2026 17:45:20 +0900</pubDate>
