@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>Preferred Networksの不正アクセス事案：開発基盤の防御とインシデント対応</title>
+      <description>国内AI企業Preferred Networks（PFN）の不正アクセス事案に関する2件の公式発表（2026年12月11日第1報・12月14日第2報）をもとに、発生日と公表日の違い、停止中の2サービス（プリロカ・PFCP）の状況、実施中の対策を整理します。「漏えい確定」と「可能性あり」の区別や、情報の機密性とサービスの可用性、認証と認可の違いを仮定の例を交えてわかりやすく解説します。あわせて、米国NISTのガイドライン「SP 800-61 Rev.3」の一般的な枠組みから、封じ込め・根絶・復旧と関係者への説明の意義について確認します。主な出典: PFN「当社システムへの不正アクセスに関するお知らせ（第１報）」（2026年12月11日） https://www.preferred.jp/ja/news/pr20261211 / PFN「当社システムへの不正アクセスに関するお知らせ（第２報）」（2026年12月14日） https://www.preferred.jp/ja/news/pr20261214 / NIST SP 800-61 Rev.3 https://csrc.nist.gov/pubs/sp/800/61/r3/final / NIST SP 800-61 Rev.3 PDF https://nvlpubs.nist.gov/nistpubs/NIST.SP.800-61r3.pdf / DOI https://doi.org/10.6028/NIST.SP.800-61r3 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Thu, 17 Dec 2026 17:42:08 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep026-20261217</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1Wp0gJKOnSuJWjSgz8-SE80yRUKoQsia0" length="7065094" type="audio/mpeg"/>
+      <itunes:duration>14:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Meta FAIRの脳活動基盤モデルと映画知覚の再構成</title>
       <description>Meta FAIRの研究チームが公開している2つの研究、脳活動の基盤モデル「Universal Brain Model（UBM）」と、映画視聴時のfMRI記録から映像・音・言語の特徴を再構成する「Brain Perception Decoder（BPD）」を整理します。EEG・MEG・iEEG・fMRI・fNIRSという5種類の計測方式をマスク付き自己符号化で学ぶ仕組みや、脳内の映像ファイルを取り出すのではなく推定特徴から新しく生成する点の違いをわかりやすく解説します。さらに、17指標中16指標という評価の正しい読み方や、4名・各約65時間という実験条件の限界、プライバシーと倫理上の論点も確認します。主な出典: Meta, Universal Brain Model (Base) 公式モデルカード https://huggingface.co/facebook/universal-brain-base / Careil et al., Brain Perception Decoder 公式リポジトリ https://github.com/facebookresearch/brain-perception-decoder / Meta, Brain Perception Decoder 公式研究デモ https://aidemos.atmeta.com/brain-perception-decoder / Universal Brain Model 論文ファイル所在 https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Wed, 16 Dec 2026 17:57:00 +0900</pubDate>
