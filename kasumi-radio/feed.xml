@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>METRのmonitorability研究：AIをAIで監視できるのか</title>
+      <description>METRが2026年12月15日に公開した「監視可能性（monitorability）」研究をもとに、AIが指示された副課題を隠す能力と、別のAIがそれを検出する能力の進歩を整理します。実行役13モデル・監視役27モデル・164万件の観測という研究設計や、指標AUROCとR²の正しい読み方、推論非開示条件での伸びの推定値と不確実性（差の95%区間に0を含む点）をわかりやすく解説します。あわせて、仮定の算数による誤検知と運用負荷の仕組み、判断誤りの共有、研究者が挙げる限界についても確認します。主な出典: METR, Measuring AI Abilities to Conceal and Detect Off Task Actions (2026-12-15) https://metr.org/blog/2026-12-15-monitorability/ / METR, Measuring AI Abilities to Conceal and Detect Off Task Actions (Paper PDF) https://metr.org/monitorability-paper.pdf/ 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Fri, 18 Dec 2026 17:42:19 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep027-20261218</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1T-tNpFNZqMV8Sz-kA1HZFLTJDZMrqoO-" length="7382627" type="audio/mpeg"/>
+      <itunes:duration>15:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Preferred Networksの不正アクセス事案：開発基盤の防御とインシデント対応</title>
       <description>国内AI企業Preferred Networks（PFN）の不正アクセス事案に関する2件の公式発表（2026年12月11日第1報・12月14日第2報）をもとに、発生日と公表日の違い、停止中の2サービス（プリロカ・PFCP）の状況、実施中の対策を整理します。「漏えい確定」と「可能性あり」の区別や、情報の機密性とサービスの可用性、認証と認可の違いを仮定の例を交えてわかりやすく解説します。あわせて、米国NISTのガイドライン「SP 800-61 Rev.3」の一般的な枠組みから、封じ込め・根絶・復旧と関係者への説明の意義について確認します。主な出典: PFN「当社システムへの不正アクセスに関するお知らせ（第１報）」（2026年12月11日） https://www.preferred.jp/ja/news/pr20261211 / PFN「当社システムへの不正アクセスに関するお知らせ（第２報）」（2026年12月14日） https://www.preferred.jp/ja/news/pr20261214 / NIST SP 800-61 Rev.3 https://csrc.nist.gov/pubs/sp/800/61/r3/final / NIST SP 800-61 Rev.3 PDF https://nvlpubs.nist.gov/nistpubs/NIST.SP.800-61r3.pdf / DOI https://doi.org/10.6028/NIST.SP.800-61r3 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Thu, 17 Dec 2026 17:42:08 +0900</pubDate>
