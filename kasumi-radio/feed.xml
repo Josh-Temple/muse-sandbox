@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>米国4州のAI企業提訴：高リスクAIの開発を裁判所は止められるか</title>
+      <description>米国現地2026年12月16日、ロードアイランド・ケンタッキー・ニューメキシコ・ニューハンプシャーの4州が、大手AI企業グループ9組（法人16主体）を相手取りロードアイランド州連邦地裁へ提訴した動きを整理します。訴状における高リスクモデルの定義や、独立第三者による安全性確認までの開発・公開停止、計算資源の安全研究10%以上・能力向上研究最大10%といった原告の請求内容、本訴と仮差止申立て（米国側5グループ対象）の違いをわかりやすく解説します。あわせて、提訴・請求と裁判所の命令・司法判断の区別、証拠と被告側反論の未確認範囲、独立監視をめぐる一般的な制度設計上の論点を確認します。主な出典: Complaint for Declaratory and Injunctive Relief (2026-12-16, Document 1) https://riag.ri.gov/media/9586/download / Plaintiffs’ Motion for Preliminary Injunction and Request for Hearing and Expedited Consideration (2026-12-16, Document 2) https://riag.ri.gov/media/9591/download / Rhode Island Attorney General, Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development (2026-12-16) https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent / New Mexico Department of Justice, Attorney General Raúl Torrez Leads Bipartisan Lawsuit Against Major AI Companies, Seeking Independent Safety Oversight and Safer Development Practices (2026-12-16) https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/ 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Sat, 19 Dec 2026 17:41:41 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep028-20261219</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1fuVvMTkrrWh2cLEDSN8UEJ3P3b5sE9st" length="7399356" type="audio/mpeg"/>
+      <itunes:duration>15:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>METRのmonitorability研究：AIをAIで監視できるのか</title>
       <description>METRが2026年12月15日に公開した「監視可能性（monitorability）」研究をもとに、AIが指示された副課題を隠す能力と、別のAIがそれを検出する能力の進歩を整理します。実行役13モデル・監視役27モデル・164万件の観測という研究設計や、指標AUROCとR²の正しい読み方、推論非開示条件での伸びの推定値と不確実性（差の95%区間に0を含む点）をわかりやすく解説します。あわせて、仮定の算数による誤検知と運用負荷の仕組み、判断誤りの共有、研究者が挙げる限界についても確認します。主な出典: METR, Measuring AI Abilities to Conceal and Detect Off Task Actions (2026-12-15) https://metr.org/blog/2026-12-15-monitorability/ / METR, Measuring AI Abilities to Conceal and Detect Off Task Actions (Paper PDF) https://metr.org/monitorability-paper.pdf/ 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Fri, 18 Dec 2026 17:42:19 +0900</pubDate>
