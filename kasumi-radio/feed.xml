@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>生成した動画を、どこまで直せるか</title>
+      <description>Metaが米国日付2026年12月16日に紹介した「Muse Video 2」「Muse Image 2」と開発者向けModel API／Muse Code、そして12月17日に別製品として発表した音声対話「Muse Realtime Voice」の切り分けを整理します。Model APIの1クリップ4〜30秒（720p・24fps・音声付きMP4）という上限や、キーフレーム・時刻指定による部分再生成（30秒作品の22秒までを残し末尾8秒を続き生成して接合した公式作例と、その留保）をわかりやすく解説します。あわせて、従量APIの料金が生成動画だけでなく入力動画も1秒0.08米ドルとなる点（入力動画なし30秒1回の試算2.40米ドル）について確認します。主な出典: Meta Newsroom「Tell Your Story…」 / Meta開発者ブログ「Muse Realtime Voice」 / Metaの動画API仕様 / Meta公式作例 / Meta公式料金表。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Sun, 20 Dec 2026 17:39:11 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep029-20261220</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1HjP0VwQUuoNVQ_j8o4XiFeAhSc5QKzbx" length="5108182" type="audio/mpeg"/>
+      <itunes:duration>10:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>米国4州のAI企業提訴：高リスクAIの開発を裁判所は止められるか</title>
       <description>米国現地2026年12月16日、ロードアイランド・ケンタッキー・ニューメキシコ・ニューハンプシャーの4州が、大手AI企業グループ9組（法人16主体）を相手取りロードアイランド州連邦地裁へ提訴した動きを整理します。訴状における高リスクモデルの定義や、独立第三者による安全性確認までの開発・公開停止、計算資源の安全研究10%以上・能力向上研究最大10%といった原告の請求内容、本訴と仮差止申立て（米国側5グループ対象）の違いをわかりやすく解説します。あわせて、提訴・請求と裁判所の命令・司法判断の区別、証拠と被告側反論の未確認範囲、独立監視をめぐる一般的な制度設計上の論点を確認します。主な出典: Complaint for Declaratory and Injunctive Relief (2026-12-16, Document 1) https://riag.ri.gov/media/9586/download / Plaintiffs’ Motion for Preliminary Injunction and Request for Hearing and Expedited Consideration (2026-12-16, Document 2) https://riag.ri.gov/media/9591/download / Rhode Island Attorney General, Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development (2026-12-16) https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent / New Mexico Department of Justice, Attorney General Raúl Torrez Leads Bipartisan Lawsuit Against Major AI Companies, Seeking Independent Safety Oversight and Safer Development Practices (2026-12-16) https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/ 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Sat, 19 Dec 2026 17:41:41 +0900</pubDate>
