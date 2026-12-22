@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>NVIDIA「NOCA」――AIがPCを操作するとき、どこまでをモデルの外側で止められるか</title>
+      <description>NVIDIA Researchが2026年12月18日に紹介した研究枠組み「NOCA（NVIDIA-Labs Open Computer Agent）」について、AIがPCを操作するときにモデルの外側でどこまで失敗を止められるのかを整理します。提案と実行判断を分離する設計と、権限分離・観測にひも付けた操作・再実行前の結果照合・操作ごとの承認・証拠を伴う完了判定という5つの制御、さらに仮例を交えた仕組みと残る限界（アカウント権限の引き継ぎ、査定モデルの判断、Native／Codex／Liteのモード差）を解説します。あわせて、NVIDIA自己報告のOSWorld 1.0（360課題・完全88.1%／部分点90.8%）とOSWorld 2.1（108課題・完全44.4%／部分点83.0%）の数字が安全率ではない点や、作業成績と制限の有効性を分けて評価する考え方を確認します。主な出典: NVIDIA Research: Five controls help keep computer-use agents within scope (2026-12-18) https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope / NVIDIA NOCA 公式Architecture https://docs.nvidia.com/noca/docs/architecture / NVIDIA NOCA 公式Agent overview https://docs.nvidia.com/noca/docs/how-it-works/agent / NVIDIA NOCA 公式概要 https://docs.nvidia.com/noca/docs/overview / NVIDIA NOCA 公式リポジトリ https://github.com/NVIDIA/NOCA / NVIDIA NOCA LICENSE https://github.com/NVIDIA/NOCA/blob/main/LICENSE / OSWorld 2.1 公式リポジトリ https://github.com/xlang-ai/OSWorld-V2 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Tue, 22 Dec 2026 17:41:57 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep031-20261222</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=156eSo8eAznm3sCQorsoaecoz5lk_-s5a" length="7232913" type="audio/mpeg"/>
+      <itunes:duration>15:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Rattle：AIが書くコードの何を証明するのか</title>
       <description>Anthropicが公開したRustに似たシステム用言語の研究プレビュー「Rattle」（Apache-2.0、保守・寄稿受付なし）について、AIが生成したコードの「何を証明するのか」を整理します。配列の例のような「指定した約束（契約）」を中間表現MIR上の証明課題に変えてAnTTで検査する仕組みと、検証済みバックエンドによりMIRからx86/Linux用実行ファイルへ変換しても意味が保たれる小さなコンパイラ例（Rattle全体の実演ではない点）を解説します。あわせて、フロントエンド・AnTT検査基盤・x86/Linuxモデルなど信頼前提の範囲、契約と要望のズレ、デバッグビルドのコンパイル時間目標「Rustより10倍」の正しい読み方、未監査で本番利用や信頼できないコードの検証が非推奨である点を確認します。主な出典: 公式README（anthropics/rattle） / 初回コミット（3237c149） / 公式デモ（exprc README: The Top-Level Theorem） / 公式の保証範囲（THREAT_MODEL.md）。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Mon, 21 Dec 2026 17:37:09 +0900</pubDate>
