@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>性能向上と利用制限を同時に導入したClaude 5.6</title>
+      <description>Anthropicが2026年12月21日付で発表した「Claude Opus 5.6」「Claude Sonnet 5.6」について、「モデルの能力」「利用料金」「実際に提供される能力」の3軸で公式一次資料を整理します。FrontierCode 2.0 Mainでの伸び（Opus 47.3%→57.6%、Sonnet 42.2%→52.1%）とTerminal-Bench 4.1での反例（Sonnet 68.8%→67.9%）、API基本単価据え置きでも処理量次第で1作業あたりの費用が増える例をわかりやすく解説します。あわせて、高リスク判定された依頼を旧モデルへ切り替える安全制御、生物分野（CB-2基準）の保護強化によるOpus公開延期の説明、モデル間の制御差や誤判定・評価の限界を確認します。主な出典: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic (2026-12-21) https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 / Claude Opus 5.6 — Claude Platform Docs https://platform.claude.com/docs/en/models/opus-5-6/overview / Claude Sonnet 5.6 — Claude Platform Docs https://platform.claude.com/docs/en/models/sonnet-5-6/overview / Claude Opus 5.6 and Claude Sonnet 5.6 — Claude changelog (2026-12-21) https://claude.com/fr/changelog/claude-opus-5-6-and-sonnet-5-6 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Thu, 24 Dec 2026 17:40:02 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep033-20261224</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1SA7nFadJuNFJLFWN5JHUPsnef98ypGEH" length="6478115" type="audio/mpeg"/>
+      <itunes:duration>13:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>数学者が骨格を設計し、AIが壁と迂回路を探す――深谷賢治氏のClaude使用開示から考える研究の分業</title>
       <description>数学者・深谷賢治氏が2026年12月10日（UTC）にarXivへv1提出した233ページの英語プレプリント「Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories」における、AnthropicのClaude使用開示（要旨末尾・本文13〜14ページ）を読み解きます。2024年頃からの研究開始と2026年6月・8月の学会発表を経て11月からAIを使い始めた時系列を踏まえ、「英文・TeXのほぼ全体」という執筆量と数学的寄与の切り分け、証明の難点発見→著者の代替方針→証明完成と適用限界の特定という往復、順序を数える確率計算の入り口をわかりやすく整理します。あわせて、著者が全文を検査して誤りを見つけ正しさの責任を負う点、欧州数学会（EMS）の2025年3月19日承認の倫理規範、および本番組は数学的正否や独立査読を判定しない留保を確認します。主な出典: arXiv:2612.16486 https://arxiv.org/abs/2612.16486 / Kenji Fukaya, Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories (arXiv v1 PDF) https://arxiv.org/pdf/2612.16486 / 同論文 AI使用開示欄（p.13直接参照） https://arxiv.org/pdf/2612.16486#page=13 / European Mathematical Society, EMS Code of Practice for Mathematical Publication（2025年3月19日承認） https://euromathsoc.org/code-of-practice 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Wed, 23 Dec 2026 17:41:59 +0900</pubDate>
