@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>400台の食器洗いロボットと96台の梱包ロボット。身体を持つAIはどのように失敗から学ぶのか</title>
+      <description>Figureが2026年12月22日に公表した400台の研究施設「The Loop」と、清華大学・AgiBot・Infinigence AIが2026年10月に論文を公開した96台の実機実験「CEL（Collective Experience Learning）」をもとに、複数台のロボットから経験を集めて失敗から学ぶ仕組みを整理します。5分間隔の経験集約サイクル（288回は収集周期の換算値であり更新完了実績ではない点）や、CELにおける5課題の評価結果（電話梱包で初期79.2%→96台FERT後98.3%と、4台・8台の反例）、失敗直前の文脈から似た成功例を検索するFERTの仕組みをわかりやすく解説します。あわせて、追加学習でも残る人間の監督・再設定の役割、96台運用時の障害損失1.3%（全稼働率98.7%と言い換えない点）、人型と車輪型の設計目的と優劣比較ではない留保を確認します。主な出典: Figure: Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale (2026-12-22) https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale / Figure: Master Plan https://www.figure.ai/master-plan / Figure: Introducing Figure 03 (2025-10-09) https://www.figure.ai/news/introducing-figure-03?id=Figure03 / Chao Yu et al.: Learning from Fleet Experience: Collective Experience Learning across 96 Robots (arXiv:2610.25736) https://arxiv.org/abs/2610.25736 / 同論文v3全文HTML https://arxiv.org/html/2610.25736v3 / CEL研究チーム公式プロジェクトページ https://cel-robot-learning.github.io/ / AGIBOT G2公式ユーザーマニュアル https://www.agibot.com/DOCS/OS/g2-user-manual 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Sat, 26 Dec 2026 17:55:13 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep035-20261226</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1esh4TNbFVirVO9JQMN6O-Q91yLoWb6X3" length="8188322" type="audio/mpeg"/>
+      <itunes:duration>17:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>「人気ランキングが嘘をつく」— AIエージェント用スキル配布の信頼を狙ったLeaderboardCoup</title>
       <description>2026年12月21日にJFrogが公表し12月22日に更新した、AIエージェント用スキル配布サイト「skills.sh」のランキング上位に紛らわしいコピーが並んだ事案「LeaderboardCoup」を整理します。約1万件という集計が配布規模であり被害者数ではない点や、導入・実行・情報流出の段階分け、Windows向けの情報窃取型動作に加えて12月21日11時57分（UTC）頃以降の変種でLinux/macOSの端末属性外部送信も観測された点をわかりやすく解説します。あわせて、Snykの再検査と監査表示の食い違い（原因未確定）、Vercelの除外措置と公式の利用者対応案内、および名前・人気・監査表示を安全の証明とせず出所・権限・検査時点を区別する考え方を確認します。主な出典: JFrog Security Research: LeaderboardCoup (2026-12-21 / 12-22 Update #2) https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ / Snyk: LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show (2026-12-22) https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/ / Vercel Security Team: Security bulletin: Malicious agent skills listed on skills.sh (2026-12-21) https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh / Agent Skills 公式仕様概要 https://agentskills.io/home / Vercel: Introducing skills, the open agent skills ecosystem (2026-01-20) https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Fri, 25 Dec 2026 17:49:30 +0900</pubDate>
