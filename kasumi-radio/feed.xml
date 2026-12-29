@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>検査に合格することと、強い設計であることは同じなのか――BeyondDRCに見るアナログ半導体レイアウトの物理ストレス</title>
+      <description>アナログ半導体の物理レイアウト設計で、LLMエージェントと人間の専門技術者を比較したプレプリント論文「BeyondDRC」を取り上げます。DRCやLVSなどの基本検査に合格したAI設計146件のうち138件（94.5%）が、後から実施した5つの物理ストレス試験の少なくとも1項目で人間参照より劣っていたという結果と、その分母や評価指標（Stress-Win%）の意味を整理します。さらに、短い設計指針を最初に与えた場合の大幅な改善（ビア93.8%→37.5%、非ビア31.3%→6.3%）と画像のみとの差、設計ループ内計算のボトルネック、2つの具体例と研究の限界までを分かりやすく解説します。※本回は2026年12月21日（UTC）投稿のarXiv v1プレプリントおよび公式リポジトリに基づく整理であり、査読採択や第三者による独立再現は未確認です。主な出典: 原論文（2026-12-21 v1） https://arxiv.org/html/2612.35410v1 / arXiv書誌ページ https://arxiv.org/abs/2612.35410 / 著者GitHubリポジトリ https://github.com/LiixTT/BeyondDRC 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Tue, 29 Dec 2026 17:51:36 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep038-20261229</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1597ebc3zUnsDrANReQwKXsc3Dzih2H-a" length="10197253" type="audio/mpeg"/>
+      <itunes:duration>21:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>同じ8Bの土台を、事後学習でどこまで強くできるか――LLM-jp-4.2 8B Thinkingに見る小型公開日本語モデルの利点と限界</title>
       <description>2026年12月25日にNIIのLLMCが公開した「LLM-jp-4.2 8B Thinking」を題材に、前版4.1 8Bと同じ事前学習チェックポイントから事後学習（SFT・DPO・分野別RL・統合と蒸留）でどこまで能力を伸ばせるのかを整理します。開発元の5分野平均（55.45→67.14、前版33BやQwen3.5-9Bとの比較）と反例（推論の差、知識の伸びの限定、27B以上モデルとのギャップ）、12月4日プレビュー時点の自己同定改善の留保をわかりやすく解説します。あわせて、重みのApache 2.0ライセンスと由来別に条件が異なる学習データ公開範囲の区別、GGUFファイルサイズ（BF16 17.2GB／Q4_K_M 5.5GB）と実動作・量子化後精度の違いを確認します。主な出典: NII LLMC 公式発表：LLM-jp-4.2 8B Thinking (2026-12-25) https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/ / 開発チーム公式技術ブログ (2026-12-25) https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/ / 公式モデルカード：llm-jp/llm-jp-4.2-8b-thinking https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking / 公式SFTデータカード https://huggingface.co/datasets/llm-jp/llm-jp-4.2-thinking-sft-data / 公式DPOデータカード https://huggingface.co/datasets/llm-jp/llm-jp-4.2-8b-thinking-dpo-data / 公式RLデータカード https://huggingface.co/datasets/llm-jp/llm-jp-4.2-thinking-rl-data / 公式GGUFファイル一覧 https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-GGUF/tree/main 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Mon, 28 Dec 2026 18:01:09 +0900</pubDate>
