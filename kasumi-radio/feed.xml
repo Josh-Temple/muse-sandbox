@@ -9,6 +9,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>コンパイルが通れば、ミレニアム懸賞問題は解けたと言えるのか――Lean 4形式化と強形式BSD予想の主張に見る、証明の四つの層</title>
+      <description>OpenAIの公開リポジトリ「openai/math」に2026年12月25日付（12月27日マージ）で追加された、数体上のアーベル多様体に対する「強形式BSD予想」の証明を主張する8論文とLean 4形式化（family 387）を取り上げます。「Leanでコンパイルが通ればミレニアム懸賞問題は解けたことになるのか？」という問いに対し、①Lean形式検証、②数学的主張の妥当性（定義の一致と範囲）、③人間専門家による査読と理解、④Clay数学研究所（CMI）の正式認定、という4つの層に分けて整理します。12月19日版（弱形式・4論文）との違い、OpenAI自身が解説文書に明記した形式化の限界、CMIの「直接提出不可・適格媒体出版・2年経過・数学界の一般的承認」という公式ルールまでを一次資料に基づき解説します。主な出典: OpenAI openai/math 更新履歴（history.md）: https://github.com/openai/math/blob/main/history.md / family 387 形式化解説文書（lean/docs/387.md）: https://github.com/openai/math/blob/main/lean/docs/387.md / 12月25日版プレプリントREADME（数体上アーベル多様体BSD）: https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md / Lean Comparatorファイル（NumberFieldBSD.lean）: https://github.com/openai/math/blob/main/lean/ComparatorChallenges/NumberFieldBSD.lean / カタログ定義（lean/formalization.yaml）: https://github.com/openai/math/blob/main/lean/formalization.yaml / MIT Andrew Sutherland氏 検証ファイル公開ページ（12月19日版・弱形式）: https://math.mit.edu/~drew/openai-bsd/ / Clay数学研究所 ミレニアム懸賞問題一覧: https://www.claymath.org/millennium-problems/ / Clay数学研究所 BSD予想公式ページ: https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/ / Clay数学研究所 公式ルール: https://www.claymath.org/millennium-problems/rules/ / Clay数学研究所 2026年12月23日付更新: https://www.claymath.org/news/millennium-prize-problems-update-2/ 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <pubDate>Wed, 30 Dec 2026 17:44:28 +0900</pubDate>
+      <guid isPermaLink="false">kasumi-radio-ep039-20261230</guid>
+      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1uQUMHxiEicG2vH3WzFPqmbVVA4-lHwdj" length="7925329" type="audio/mpeg"/>
+      <itunes:duration>16:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>検査に合格することと、強い設計であることは同じなのか――BeyondDRCに見るアナログ半導体レイアウトの物理ストレス</title>
       <description>アナログ半導体の物理レイアウト設計で、LLMエージェントと人間の専門技術者を比較したプレプリント論文「BeyondDRC」を取り上げます。DRCやLVSなどの基本検査に合格したAI設計146件のうち138件（94.5%）が、後から実施した5つの物理ストレス試験の少なくとも1項目で人間参照より劣っていたという結果と、その分母や評価指標（Stress-Win%）の意味を整理します。さらに、短い設計指針を最初に与えた場合の大幅な改善（ビア93.8%→37.5%、非ビア31.3%→6.3%）と画像のみとの差、設計ループ内計算のボトルネック、2つの具体例と研究の限界までを分かりやすく解説します。※本回は2026年12月21日（UTC）投稿のarXiv v1プレプリントおよび公式リポジトリに基づく整理であり、査読採択や第三者による独立再現は未確認です。主な出典: 原論文（2026-12-21 v1） https://arxiv.org/html/2612.35410v1 / arXiv書誌ページ https://arxiv.org/abs/2612.35410 / 著者GitHubリポジトリ https://github.com/LiixTT/BeyondDRC 。音声: VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
       <pubDate>Tue, 29 Dec 2026 17:51:36 +0900</pubDate>
